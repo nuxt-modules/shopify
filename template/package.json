@@ -18,7 +18,7 @@
         "@nuxt/ui": "^4.13.1",
         "@nuxtjs/critters": "^0.10.1",
         "@nuxtjs/i18n": "^10.7.0",
-        "@nuxtjs/shopify": ">=1.1.0",
+        "@nuxtjs/shopify": ">=2.2.0",
         "@shopify/hydrogen": "^2026.10.3",
         "@tailwindcss/typography": "^0.5.20",
         "nuxt": "^4.7.0",
