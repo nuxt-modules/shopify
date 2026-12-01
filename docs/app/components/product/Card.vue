@@ -11,7 +11,7 @@ const price = computed(() => formatMoney(props.product.priceRange.minVariantPric
 
 const image = computed(() => props.product.featuredImage)
 const src = computed(() => image.value?.url ?? '')
-const to = computed(() => `https://demostore.mock.shop/products/${props.product.handle}`)
+const to = computed(() => `https://shop-template.nuxt.dev/products/${props.product.handle}`)
 </script>
 
 <template>

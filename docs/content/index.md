@@ -45,7 +45,7 @@ title: Minimal API for your Storefront
 #component
 ::product-image
 ---
-handle: hoodie
+handle: zip-hoodie
 sizes: xs:545px sm:545px md:545px lg:392px xl:392px
 class: w-full aspect-square
 ---
