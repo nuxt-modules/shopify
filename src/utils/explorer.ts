@@ -42,7 +42,7 @@ export function createExplorerHandler(clientType: ShopifyClientType, endpoint: s
   return defineEventHandler(async (event: H3Event) => {
     assertLocalRequest(event)
 
-    const { renderGraphiQL } = await import('@graphql-yoga/render-graphiql')
+    const { renderGraphiQL } = await import('graphql-yoga')
     const { variables } = getQuery(event)
 
     setResponseHeader(event, 'content-type', 'text/html')

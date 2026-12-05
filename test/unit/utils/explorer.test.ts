@@ -83,7 +83,7 @@ describe('createExplorerHandler', () => {
     const path = variables === undefined ? '/_explorer/storefront' : `/_explorer/storefront?variables=${encodeURIComponent(variables)}`
     const html: string = await createExplorerHandler(ShopifyClientType.Storefront, ENDPOINT)(createTestEvent({ path, headers: { host: 'localhost:3005' }, remoteAddress: '127.0.0.1' }))
 
-    return { html, options: JSON.parse(html.match(/querySelector\('#root'\),\n[ \t]*(\{.*\}),\n/)![1]!) }
+    return { html, options: JSON.parse(html.match(/renderYogaGraphiQL\(root,(\{.*\})\)\}\)<\/script>/)![1]!) }
   }
 
   it('opens the explorer on the endpoint of its client', async () => {
