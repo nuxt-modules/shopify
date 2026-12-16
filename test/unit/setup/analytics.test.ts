@@ -14,6 +14,7 @@ vi.mock('@nuxt/kit', () => ({
   addServerHandler: vi.fn(),
   addServerImports: vi.fn(),
   extendRouteRules: vi.fn(),
+  getNitroVersion: () => 2,
 }))
 
 vi.mock('#src/utils/log', () => ({ useLogger: () => createLoggerStub({ warn }) }))

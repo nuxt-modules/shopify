@@ -20,6 +20,7 @@ vi.mock('@nuxt/kit', () => ({
   addServerHandler,
   addServerImports: vi.fn(),
   extendRouteRules,
+  getNitroVersion: () => 2,
 }))
 
 const { ShopifyClientType, configObjectSchema } = await import('#src/schemas')
