@@ -16,6 +16,7 @@ vi.mock('@nuxt/kit', () => ({
   addDevServerHandler: (handler: (typeof devServerHandlers)[number]) => devServerHandlers.push(handler),
   addServerHandler,
   extendRouteRules: vi.fn(),
+  getNitroVersion: () => 2,
 }))
 
 const explorer = await import('#src/utils/explorer')
